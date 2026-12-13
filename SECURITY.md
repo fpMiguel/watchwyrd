@@ -1,5 +1,7 @@
 # Security Policy
 
+> **This project is archived (2026-12-13).** No security reports will be handled and no fixes will be released. The policy below is kept for historical reference.
+
 ## Supported Versions
 
 | Version | Supported          |
