@@ -1,3 +1,5 @@
+> **This project is archived and no longer maintained.** The final release is [v0.4.0](https://github.com/fpMiguel/watchwyrd/releases/tag/v0.4.0); the Docker image `ghcr.io/fpmiguel/watchwyrd:0.4.0` remains available for self-hosting.
+
 <div align="center">
 
 # 🔮 Watchwyrd
@@ -11,10 +13,9 @@
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED.svg?logo=docker&logoColor=white)](https://docs.docker.com/)
 [![Stremio](https://img.shields.io/badge/Stremio-addon-8A5DC8.svg?logo=stremio&logoColor=white)](https://www.stremio.com/)
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/Security-policy-blue.svg)](SECURITY.md)
-[![Maintained](https://img.shields.io/badge/Maintained-yes-green.svg)](https://github.com/fpMiguel/watchwyrd/graphs/commit-activity)
+[![Maintained](https://img.shields.io/badge/Maintained-no-red.svg)](https://github.com/fpMiguel/watchwyrd)
 
 [![BYOK](https://img.shields.io/badge/BYOK-Bring%20Your%20Own%20Key-orange.svg)](#-privacy--security)
 [![Gemini](https://img.shields.io/badge/Gemini-supported-4285F4.svg?logo=google&logoColor=white)](https://ai.google.dev/)
@@ -28,6 +29,10 @@
 </div>
 
 ---
+
+## Project status
+
+This repository was archived on 2026-12-13. It is no longer maintained: issues, pull requests and security reports will not be handled. The final release v0.4.0 and its Docker image remain available, and the self-hosting instructions below still apply.
 
 ## ✨ Features
 
